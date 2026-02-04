@@ -1,0 +1,13 @@
+print("Please Enter the length of the rectangle.")
+length = float(input("length"))
+print (length)
+print("Please Enter the width of the rectangle.")
+width = float(input("width"))
+print (width)
+input("Click enter to proceed to find area of the rectangle")
+area = length*width
+print (f"Your area is  {area}cm^2")
+input("Click enter to proceed to find perimeter of the rectangle")
+perimeter = 2*(length+width)
+print (f"Your perimeter is  {perimeter}cm")
+input("Click enter to exit")
